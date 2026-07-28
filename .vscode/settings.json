@@ -1,0 +1,16 @@
+{
+  // Workspace settings win over user settings, so these keep the Claude Code
+  // config visible in the Explorer even if a global setting hides dotfiles.
+  "files.exclude": {
+    "**/.claude": false,
+    "**/.vscode": false
+  },
+  "search.exclude": {
+    "**/.claude": false
+  },
+  "explorer.excludeGitIgnoredFiles": false,
+  "files.watcherExclude": {
+    "**/.claude": false
+  },
+  "markdown.validate.enabled": true
+}
